@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Alex Kumar</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="particles"></canvas>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo"><span class="logo-bracket">&lt;</span>Alex<span class="logo-bracket">/&gt;</span></a>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="skills.html" class="nav-link">Skills</a></li>
+        <li><a href="projects.html" class="nav-link">Projects</a></li>
+        <li><a href="resume.html" class="nav-link">Resume</a></li>
+        <li><a href="contact.html" class="nav-link active">Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <button id="theme-toggle" class="theme-btn"><i class="fa-solid fa-moon"></i></button>
+        <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+      </div>
+    </div>
+  </nav>
+
+  <header class="page-header">
+    <h1 data-aos="fade-down">Get in <span class="grad-text">Touch</span></h1>
+    <p data-aos="fade-up">Let's build something amazing together 🚀</p>
+  </header>
+
+  <section class="contact-section">
+    <div class="contact-wrap">
+      <!-- Contact Info -->
+      <div class="contact-info" data-aos="fade-right">
+        <h2>Let's Connect!</h2>
+        <p>I'm open to freelance projects, internships, and exciting collaborations.</p>
+        <div class="contact-item"><i class="fa-solid fa-envelope"></i><span>alex@example.com</span></div>
+        <div class="contact-item"><i class="fa-solid fa-phone"></i><span>+91 98765-43210</span></div>
+        <div class="contact-item"><i class="fa-solid fa-location-dot"></i><span>India</span></div>
+
+        <div class="socials-big">
+          <a href="#"><i class="fa-brands fa-github"></i></a>
+          <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <form class="contact-form" data-aos="fade-left" id="contact-form">
+        <div class="input-group">
+          <input type="text" id="name" required>
+          <label for="name">Your Name</label>
+        </div>
+        <div class="input-group">
+          <input type="email" id="email" required>
+          <label for="email">Your Email</label>
+        </div>
+        <div class="input-group">
+          <input type="text" id="subject" required>
+          <label for="subject">Subject</label>
+        </div>
+        <div class="input-group">
+          <textarea id="message" rows="5" required></textarea>
+          <label for="message">Your Message</label>
+        </div>
+        <button type="submit" class="btn btn-primary">
+          <i class="fa-solid fa-paper-plane"></i> Send Message
+        </button>
+        <p class="form-note" id="form-note"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Chatbot Widget -->
+  <div class="chatbot" id="chatbot">
+    <button class="chatbot-toggle" id="chatbot-toggle">
+      <i class="fa-solid fa-comments"></i>
+    </button>
+    <div class="chatbot-box" id="chatbot-box">
+      <div class="chatbot-header">
+        <strong>AlexBot 🤖</strong>
+        <span id="chatbot-close">✕</span>
+      </div>
+      <div class="chatbot-messages" id="chatbot-messages">
+        <div class="bot-msg">Hi there! I'm AlexBot. Ask me anything about Alex 🚀</div>
+      </div>
+      <div class="chatbot-input">
+        <input type="text" id="chat-input" placeholder="Type a message..."/>
+        <button id="chat-send"><i class="fa-solid fa-paper-plane"></i></button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer"><p>© 2025 Alex Kumar. Built with 💙 and lots of ☕</p></footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

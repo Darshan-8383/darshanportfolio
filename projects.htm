@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Alex Kumar</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="particles"></canvas>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo"><span class="logo-bracket">&lt;</span>Alex<span class="logo-bracket">/&gt;</span></a>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="skills.html" class="nav-link">Skills</a></li>
+        <li><a href="projects.html" class="nav-link active">Projects</a></li>
+        <li><a href="resume.html" class="nav-link">Resume</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <button id="theme-toggle" class="theme-btn"><i class="fa-solid fa-moon"></i></button>
+        <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+      </div>
+    </div>
+  </nav>
+
+  <header class="page-header">
+    <h1 data-aos="fade-down">My <span class="grad-text">Projects</span></h1>
+    <p data-aos="fade-up">Things I've built with passion & code</p>
+  </header>
+
+  <!-- Project Filters -->
+  <div class="filters" data-aos="fade-up">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="web">Web</button>
+    <button class="filter-btn" data-filter="python">Python</button>
+    <button class="filter-btn" data-filter="java">Java</button>
+  </div>
+
+  <!-- Projects Grid -->
+  <section class="projects-grid">
+
+    <div class="project-card" data-category="web" data-aos="fade-up">
+      <div class="project-img">
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600" alt="Student Attendance Viewer">
+        <div class="project-overlay">
+          <a href="#" class="icon-btn"><i class="fa-solid fa-eye"></i></a>
+          <a href="#" class="icon-btn"><i class="fa-brands fa-github"></i></a>
+        </div>
+      </div>
+      <div class="project-body">
+        <h3>Student Attendance Viewer ⭐</h3>
+        <p>A full-stack web app to track, view, and analyze student attendance with beautiful charts and role-based dashboards.</p>
+        <div class="tech-stack">
+          <span>HTML</span><span>CSS</span><span>JS</span><span>PHP</span><span>MySQL</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card" data-category="web" data-aos="fade-up" data-aos-delay="100">
+      <div class="project-img">
+        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=600" alt="Portfolio">
+        <div class="project-overlay">
+          <a href="#" class="icon-btn"><i class="fa-solid fa-eye"></i></a>
+          <a href="#" class="icon-btn"><i class="fa-brands fa-github"></i></a>
+        </div>
+      </div>
+      <div class="project-body">
+        <h3>Personal Portfolio</h3>
+        <p>This very website! A multi-page responsive portfolio with particle animations, glassmorphism, and dark mode.</p>
+        <div class="tech-stack">
+          <span>HTML</span><span>CSS</span><span>JS</span><span>AOS</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card" data-category="python" data-aos="fade-up" data-aos-delay="200">
+      <div class="project-img">
+        <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=600" alt="AI Chatbot">
+        <div class="project-overlay">
+          <a href="#" class="icon-btn"><i class="fa-solid fa-eye"></i></a>
+          <a href="#" class="icon-btn"><i class="fa-brands fa-github"></i></a>
+        </div>
+      </div>
+      <div class="project-body">
+        <h3>AI Study Chatbot</h3>
+        <p>A command-line + web chatbot that helps students with CS concepts, built using Python and OpenAI API.</p>
+        <div class="tech-stack">
+          <span>Python</span><span>Flask</span><span>OpenAI</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card" data-category="java" data-aos="fade-up" data-aos-delay="300">
+      <div class="project-img">
+        <img src="https://images.unsplash.com/photo-1607799279861-4dd421887fb3?w=600" alt="Library System">
+        <div class="project-overlay">
+          <a href="#" class="icon-btn"><i class="fa-solid fa-eye"></i></a>
+          <a href="#" class="icon-btn"><i class="fa-brands fa-github"></i></a>
+        </div>
+      </div>
+      <div class="project-body">
+        <h3>Library Management System</h3>
+        <p>Desktop application for managing library books, members, and transactions — built with Java Swing & JDBC.</p>
+        <div class="tech-stack">
+          <span>Java</span><span>Swing</span><span>JDBC</span><span>MySQL</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card" data-category="web" data-aos="fade-up" data-aos-delay="400">
+      <div class="project-img">
+        <img src="https://images.unsplash.com/photo-1542831371-29b0f74f9713?w=600" alt="Weather App">
+        <div class="project-overlay">
+          <a href="#" class="icon-btn"><i class="fa-solid fa-eye"></i></a>
+          <a href="#" class="icon-btn"><i class="fa-brands fa-github"></i></a>
+        </div>
+      </div>
+      <div class="project-body">
+        <h3>Weather Forecast App</h3>
+        <p>Real-time weather app with 7-day forecast, location search, and animated weather icons using OpenWeather API.</p>
+        <div class="tech-stack">
+          <span>HTML</span><span>CSS</span><span>JS</span><span>API</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card" data-category="python" data-aos="fade-up" data-aos-delay="500">
+      <div class="project-img">
+        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600" alt="Data Viz">
+        <div class="project-overlay">
+          <a href="#" class="icon-btn"><i class="fa-solid fa-eye"></i></a>
+          <a href="#" class="icon-btn"><i class="fa-brands fa-github"></i></a>
+        </div>
+      </div>
+      <div class="project-body">
+        <h3>COVID-19 Data Dashboard</h3>
+        <p>Interactive data visualization dashboard of global COVID trends built using Python, Pandas, and Plotly.</p>
+        <div class="tech-stack">
+          <span>Python</span><span>Pandas</span><span>Plotly</span>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <footer class="footer"><p>© 2025 Alex Kumar. Built with 💙 and lots of ☕</p></footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

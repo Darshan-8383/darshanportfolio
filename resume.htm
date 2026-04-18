@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume | Alex Kumar</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="particles"></canvas>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo"><span class="logo-bracket">&lt;</span>Alex<span class="logo-bracket">/&gt;</span></a>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="skills.html" class="nav-link">Skills</a></li>
+        <li><a href="projects.html" class="nav-link">Projects</a></li>
+        <li><a href="resume.html" class="nav-link active">Resume</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <button id="theme-toggle" class="theme-btn"><i class="fa-solid fa-moon"></i></button>
+        <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+      </div>
+    </div>
+  </nav>
+
+  <header class="page-header">
+    <h1 data-aos="fade-down">My <span class="grad-text">Resume</span></h1>
+    <p data-aos="fade-up">A quick glance at my professional journey</p>
+    <a href="resume.pdf" download class="btn btn-primary" style="margin-top:1.5rem;">
+      <i class="fa-solid fa-download"></i> Download PDF
+    </a>
+  </header>
+
+  <section class="resume-section">
+    <div class="resume-grid">
+
+      <!-- Education -->
+      <div class="resume-col" data-aos="fade-right">
+        <h2><i class="fa-solid fa-graduation-cap"></i> Education</h2>
+        <div class="resume-item">
+          <h3>B.Tech — Computer Science Engineering</h3>
+          <span>XYZ Institute of Technology | 2022 – 2026</span>
+          <p>CGPA: 8.7/10 — Specializing in Full-Stack Dev & AI/ML</p>
+        </div>
+        <div class="resume-item">
+          <h3>Senior Secondary (12th)</h3>
+          <span>ABC School | 2020 – 2022</span>
+          <p>PCM + CS | 92%</p>
+        </div>
+        <div class="resume-item">
+          <h3>Secondary (10th)</h3>
+          <span>ABC School | 2019 – 2020</span>
+          <p>94% | Science Stream</p>
+        </div>
+      </div>
+
+      <!-- Experience -->
+      <div class="resume-col" data-aos="fade-left">
+        <h2><i class="fa-solid fa-briefcase"></i> Experience</h2>
+        <div class="resume-item">
+          <h3>Web Dev Intern</h3>
+          <span>TechStart Pvt Ltd | Summer 2024</span>
+          <p>Built responsive landing pages, improved site speed by 40%.</p>
+        </div>
+        <div class="resume-item">
+          <h3>Open Source Contributor</h3>
+          <span>GitHub | 2023 – Present</span>
+          <p>Contributed to 5+ open-source projects in JS & Python.</p>
+        </div>
+        <div class="resume-item">
+          <h3>Coding Club Member</h3>
+          <span>College Tech Society | 2022 – Present</span>
+          <p>Organized hackathons, mentored juniors in DSA.</p>
+        </div>
+      </div>
+
+      <!-- Certifications -->
+      <div class="resume-col" data-aos="fade-right">
+        <h2><i class="fa-solid fa-certificate"></i> Certifications</h2>
+        <div class="resume-item"><h3>Meta Front-End Developer</h3><span>Coursera, 2024</span></div>
+        <div class="resume-item"><h3>Python for Everybody</h3><span>University of Michigan, 2023</span></div>
+        <div class="resume-item"><h3>AWS Cloud Practitioner</h3><span>Amazon, 2024</span></div>
+      </div>
+
+      <!-- Achievements -->
+      <div class="resume-col" data-aos="fade-left">
+        <h2><i class="fa-solid fa-trophy"></i> Achievements</h2>
+        <div class="resume-item"><h3>🥇 Smart India Hackathon '24</h3><span>Top 10 Finalist</span></div>
+        <div class="resume-item"><h3>🥈 CodeChef Starters</h3><span>Global Rank 340</span></div>
+        <div class="resume-item"><h3>🏆 Best Project Award</h3><span>College TechFest 2024</span></div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="footer"><p>© 2025 Alex Kumar. Built with 💙 and lots of ☕</p></footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
